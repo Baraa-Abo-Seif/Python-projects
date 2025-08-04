@@ -1,0 +1,19 @@
+Project: Practice Customer Data Cleaning
+
+Main Contents:
+- Customer data preprocessing
+- Data quality assessment
+- Missing value handling
+- Feature engineering
+
+Libraries Used:
+- Pandas
+- NumPy
+- Scikit-learn
+- Missingno
+
+Key Features:
+- Data validation
+- Duplicate detection
+- Outlier handling
+- Data standardization

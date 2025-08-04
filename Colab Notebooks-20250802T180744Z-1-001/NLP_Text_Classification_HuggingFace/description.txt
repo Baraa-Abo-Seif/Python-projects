@@ -1,0 +1,19 @@
+Project: NLP Text Classification HuggingFace
+
+Main Contents:
+- Transformer models
+- Text preprocessing
+- Model fine-tuning
+- Performance evaluation
+
+Libraries Used:
+- Transformers
+- PyTorch
+- Datasets
+- Tokenizers
+
+Key Features:
+- BERT implementation
+- Custom dataset handling
+- Transfer learning
+- Evaluation metrics

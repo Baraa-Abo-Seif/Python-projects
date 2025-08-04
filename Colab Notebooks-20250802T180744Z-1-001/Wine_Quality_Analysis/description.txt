@@ -1,0 +1,19 @@
+Project: Wine Quality Analysis
+
+Main Contents:
+- Wine quality prediction
+- Chemical analysis
+- Feature importance
+- Model comparison
+
+Libraries Used:
+- Scikit-learn
+- Pandas
+- XGBoost
+- Matplotlib
+
+Key Features:
+- Quality classification
+- Chemical correlation
+- Feature selection
+- Model evaluation

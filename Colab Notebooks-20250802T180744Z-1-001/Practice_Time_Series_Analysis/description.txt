@@ -1,0 +1,19 @@
+Project: Time Series Analysis
+
+Main Contents:
+- Time series decomposition
+- Trend and seasonality analysis
+- Stationarity testing
+- Forecasting methods
+
+Libraries Used:
+- Statsmodels
+- Pandas
+- NumPy
+- Matplotlib
+
+Key Features:
+- Moving averages
+- Seasonal decomposition
+- Autocorrelation analysis
+- Time series visualization

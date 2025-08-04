@@ -1,0 +1,19 @@
+Project: Learning Tasks V2
+
+Main Contents:
+- Advanced programming tasks
+- Complex data analysis
+- Statistical modeling
+- Machine learning implementation
+
+Libraries Used:
+- Scikit-learn
+- Pandas
+- NumPy
+- TensorFlow
+
+Key Features:
+- Algorithm implementation
+- Model development
+- Data preprocessing
+- Performance evaluation

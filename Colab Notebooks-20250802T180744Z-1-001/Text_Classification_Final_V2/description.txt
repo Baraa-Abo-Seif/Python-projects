@@ -1,0 +1,19 @@
+Project: Text Classification Final V2
+
+Main Contents:
+- Advanced NLP techniques
+- BERT implementation
+- Fine-tuning strategies
+- Model optimization
+
+Libraries Used:
+- Transformers
+- PyTorch
+- TensorFlow
+- Pandas
+
+Key Features:
+- Transformer models
+- Transfer learning
+- Advanced preprocessing
+- Performance tuning

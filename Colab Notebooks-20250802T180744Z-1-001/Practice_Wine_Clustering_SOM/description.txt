@@ -1,0 +1,19 @@
+Project: Practice Wine Clustering SOM
+
+Main Contents:
+- Self-Organizing Maps
+- Wine quality clustering
+- Feature analysis
+- Visualization techniques
+
+Libraries Used:
+- MiniSom
+- NumPy
+- Pandas
+- Matplotlib
+
+Key Features:
+- SOM implementation
+- Cluster visualization
+- Quality assessment
+- Pattern recognition

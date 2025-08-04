@@ -1,0 +1,19 @@
+Project: Text Classification Final V1
+
+Main Contents:
+- Text preprocessing
+- Feature extraction
+- Model implementation
+- Performance evaluation
+
+Libraries Used:
+- NLTK
+- Scikit-learn
+- Pandas
+- TensorFlow
+
+Key Features:
+- Text cleaning
+- Vectorization
+- Classification models
+- Evaluation metrics

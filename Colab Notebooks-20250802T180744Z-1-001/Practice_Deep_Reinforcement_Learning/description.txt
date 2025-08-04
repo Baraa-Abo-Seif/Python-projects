@@ -1,0 +1,19 @@
+Project: Practice Deep Reinforcement Learning
+
+Main Contents:
+- Environment setup
+- Agent implementation
+- Policy optimization
+- Reward modeling
+
+Libraries Used:
+- Gym/Gymnasium
+- TensorFlow
+- Stable Baselines3
+- NumPy
+
+Key Features:
+- DQN implementation
+- Policy gradients
+- Experience replay
+- Environment interaction

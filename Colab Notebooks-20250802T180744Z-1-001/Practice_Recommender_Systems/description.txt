@@ -1,0 +1,19 @@
+Project: Recommender Systems
+
+Main Contents:
+- Collaborative filtering
+- Content-based filtering
+- Hybrid recommender systems
+- Rating prediction
+
+Libraries Used:
+- Surprise
+- Pandas
+- NumPy
+- Scikit-learn
+
+Key Features:
+- User-item matrix
+- Similarity metrics
+- Matrix factorization
+- Evaluation metrics

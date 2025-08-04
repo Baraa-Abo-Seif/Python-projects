@@ -1,0 +1,19 @@
+Project: Assignment Tasks
+
+Main Contents:
+- Problem-solving exercises
+- Implementation tasks
+- Analysis challenges
+- Visualization assignments
+
+Libraries Used:
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+Key Features:
+- Practical exercises
+- Data analysis tasks
+- Code implementation
+- Result interpretation

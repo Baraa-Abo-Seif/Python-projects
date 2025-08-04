@@ -1,0 +1,19 @@
+Project: Data Science Learning Series
+
+Main Contents:
+- Basic data manipulation
+- Statistical analysis
+- Visualization techniques
+- Machine learning fundamentals
+
+Libraries Used:
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+Key Features:
+- Data cleaning
+- Exploratory analysis
+- Basic modeling
+- Performance metrics

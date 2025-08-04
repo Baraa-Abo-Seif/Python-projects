@@ -1,0 +1,19 @@
+Project: Twitter Jordan Trends Analysis
+
+Main Contents:
+- Data collection from Twitter
+- Trend analysis
+- Sentiment analysis
+- Topic modeling
+
+Libraries Used:
+- Tweepy
+- NLTK
+- Pandas
+- TextBlob
+
+Key Features:
+- Tweet preprocessing
+- Sentiment classification
+- Trend visualization
+- Hashtag analysis

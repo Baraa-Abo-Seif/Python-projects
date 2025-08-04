@@ -1,0 +1,19 @@
+Project: Supervised ML Regression
+
+Main Contents:
+- Data preprocessing
+- Feature engineering
+- Model selection
+- Performance optimization
+
+Libraries Used:
+- Scikit-learn
+- Pandas
+- NumPy
+- XGBoost
+
+Key Features:
+- Feature selection
+- Cross-validation
+- Model comparison
+- Hyperparameter tuning

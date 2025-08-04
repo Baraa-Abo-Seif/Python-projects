@@ -1,0 +1,19 @@
+Project: Speech Recognition
+
+Main Contents:
+- Audio preprocessing
+- Feature extraction
+- Speech-to-text conversion
+- Language modeling
+
+Libraries Used:
+- SpeechRecognition
+- PyAudio
+- librosa
+- NumPy
+
+Key Features:
+- MFCC extraction
+- Noise reduction
+- Language model integration
+- Real-time transcription

@@ -1,0 +1,19 @@
+Project: Quick Exploratory Analysis V2
+
+Main Contents:
+- Advanced data profiling
+- Interactive visualizations
+- Statistical testing
+- Feature relationships
+
+Libraries Used:
+- Plotly
+- Scipy
+- Pandas
+- Seaborn
+
+Key Features:
+- Interactive dashboards
+- Statistical analysis
+- Feature importance
+- Pattern discovery

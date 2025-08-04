@@ -1,0 +1,19 @@
+Project: Practice Sentiment Analysis BERT
+
+Main Contents:
+- BERT implementation
+- Sentiment classification
+- Fine-tuning
+- Model evaluation
+
+Libraries Used:
+- Transformers
+- PyTorch
+- TensorFlow
+- Pandas
+
+Key Features:
+- Pre-trained BERT
+- Text preprocessing
+- Transfer learning
+- Performance metrics

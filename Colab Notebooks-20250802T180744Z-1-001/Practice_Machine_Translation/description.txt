@@ -1,0 +1,19 @@
+Project: Practice Machine Translation
+
+Main Contents:
+- Neural machine translation
+- Sequence-to-sequence models
+- Attention mechanisms
+- Language processing
+
+Libraries Used:
+- TensorFlow
+- Transformers
+- NLTK
+- Pandas
+
+Key Features:
+- Translation models
+- Attention visualization
+- BLEU score evaluation
+- Multi-language support

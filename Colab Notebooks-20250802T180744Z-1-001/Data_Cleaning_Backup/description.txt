@@ -1,0 +1,19 @@
+Project: Data Cleaning Backup
+
+Main Contents:
+- Data validation
+- Missing value handling
+- Outlier detection
+- Data transformation
+
+Libraries Used:
+- Pandas
+- NumPy
+- Scikit-learn
+- Missingno
+
+Key Features:
+- Data quality checks
+- Imputation methods
+- Anomaly detection
+- Data normalization

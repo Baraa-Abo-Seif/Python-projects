@@ -1,0 +1,19 @@
+Project: Data Analysis Task 4
+
+Main Contents:
+- Advanced data analysis
+- Complex visualization
+- Statistical testing
+- Model implementation
+
+Libraries Used:
+- Pandas
+- SciPy
+- Seaborn
+- Scikit-learn
+
+Key Features:
+- Hypothesis testing
+- Advanced plotting
+- Model development
+- Results analysis

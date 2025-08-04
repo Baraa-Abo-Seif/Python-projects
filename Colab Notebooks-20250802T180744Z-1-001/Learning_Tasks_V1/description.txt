@@ -1,0 +1,19 @@
+Project: Learning Tasks Series
+
+Main Contents:
+- Basic programming concepts
+- Data manipulation exercises
+- Visualization practice
+- Analysis techniques
+
+Libraries Used:
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+Key Features:
+- Hands-on exercises
+- Practice problems
+- Implementation examples
+- Solution validation

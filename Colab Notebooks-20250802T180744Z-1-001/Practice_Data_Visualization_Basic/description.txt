@@ -1,0 +1,19 @@
+Project: Basic Data Visualization
+
+Main Contents:
+- Data visualization fundamentals
+- Creating basic plots and charts
+- Customizing visualizations
+- Interactive plotting
+
+Libraries Used:
+- Matplotlib
+- Seaborn
+- Plotly
+- Pandas
+
+Key Features:
+- Line plots and scatter plots
+- Bar charts and histograms
+- Box plots and violin plots
+- Color schemes and styling

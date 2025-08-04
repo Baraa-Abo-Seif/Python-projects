@@ -1,0 +1,19 @@
+Project: Data Analysis Draft
+
+Main Contents:
+- Initial data exploration
+- Preliminary analysis
+- Basic visualizations
+- Model prototyping
+
+Libraries Used:
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+Key Features:
+- Data cleaning
+- Basic statistics
+- Simple plots
+- Initial models

@@ -1,0 +1,19 @@
+Project: Practice Clustering KMeans
+
+Main Contents:
+- K-means clustering
+- Cluster analysis
+- Centroid optimization
+- Cluster evaluation
+
+Libraries Used:
+- Scikit-learn
+- NumPy
+- Pandas
+- Matplotlib
+
+Key Features:
+- Elbow method
+- Silhouette analysis
+- Cluster visualization
+- Feature scaling

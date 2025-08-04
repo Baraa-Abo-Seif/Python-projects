@@ -1,0 +1,19 @@
+Project: Data Visualization Matplotlib V2
+
+Main Contents:
+- Advanced plotting techniques
+- Interactive visualizations
+- Custom plot styles
+- Animation creation
+
+Libraries Used:
+- Matplotlib
+- Plotly
+- Seaborn
+- Pandas
+
+Key Features:
+- Complex charts
+- Custom animations
+- Interactive plots
+- Publication-ready figures

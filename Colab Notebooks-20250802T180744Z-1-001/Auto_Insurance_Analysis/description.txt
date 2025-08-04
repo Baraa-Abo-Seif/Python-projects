@@ -1,0 +1,19 @@
+Project: Auto Insurance Analysis
+
+Main Contents:
+- Risk assessment
+- Premium calculation
+- Claims analysis
+- Customer segmentation
+
+Libraries Used:
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Seaborn
+
+Key Features:
+- Risk modeling
+- Customer profiling
+- Predictive analytics
+- Statistical analysis

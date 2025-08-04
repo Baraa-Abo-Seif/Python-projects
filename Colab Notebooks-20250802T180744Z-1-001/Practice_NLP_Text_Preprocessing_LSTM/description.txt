@@ -1,0 +1,19 @@
+Project: NLP Text Preprocessing with LSTM
+
+Main Contents:
+- Text preprocessing pipeline
+- LSTM model implementation
+- Sequence processing
+- Text generation and prediction
+
+Libraries Used:
+- TensorFlow/Keras
+- NLTK
+- SpaCy
+- Pandas
+
+Key Features:
+- Text cleaning and normalization
+- Word embeddings
+- Sequence padding
+- Bidirectional LSTM layers

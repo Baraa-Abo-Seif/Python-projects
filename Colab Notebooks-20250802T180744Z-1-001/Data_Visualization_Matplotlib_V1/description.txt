@@ -1,0 +1,19 @@
+Project: Data Visualization with Matplotlib
+
+Main Contents:
+- Advanced plotting techniques
+- Custom visualizations
+- Multi-plot layouts
+- Interactive graphics
+
+Libraries Used:
+- Matplotlib
+- Seaborn
+- Pandas
+- NumPy
+
+Key Features:
+- Complex plots
+- Custom styling
+- Animation
+- Plot customization

@@ -1,0 +1,19 @@
+Project: Data Analysis Task4 New
+
+Main Contents:
+- Enhanced data processing
+- Advanced analytics
+- Complex visualizations
+- Model optimization
+
+Libraries Used:
+- Pandas
+- Scikit-learn
+- Matplotlib
+- XGBoost
+
+Key Features:
+- Feature engineering
+- Model selection
+- Hyperparameter tuning
+- Results visualization

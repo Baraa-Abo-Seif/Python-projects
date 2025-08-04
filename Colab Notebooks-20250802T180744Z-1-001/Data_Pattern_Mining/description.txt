@@ -1,0 +1,19 @@
+Project: Data Pattern Mining
+
+Main Contents:
+- Pattern discovery
+- Association rules
+- Sequential patterns
+- Frequent itemsets
+
+Libraries Used:
+- MLxtend
+- Pandas
+- NumPy
+- Matplotlib
+
+Key Features:
+- Market basket analysis
+- Pattern visualization
+- Rule generation
+- Pattern evaluation

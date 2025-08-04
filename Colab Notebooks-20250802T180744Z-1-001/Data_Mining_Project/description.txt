@@ -1,0 +1,19 @@
+Project: Data Mining Project
+
+Main Contents:
+- Data preprocessing and cleaning
+- Pattern discovery
+- Association rule mining
+- Predictive modeling
+
+Libraries Used:
+- Pandas
+- Scikit-learn
+- MLxtend
+- NumPy
+
+Key Features:
+- Data cleaning
+- Feature extraction
+- Pattern recognition
+- Model evaluation

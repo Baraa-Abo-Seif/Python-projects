@@ -1,0 +1,19 @@
+Project: Practice Text Generation RNN
+
+Main Contents:
+- Text sequence modeling
+- RNN architecture
+- Character-level generation
+- Word-level generation
+
+Libraries Used:
+- TensorFlow
+- Keras
+- NLTK
+- NumPy
+
+Key Features:
+- LSTM layers
+- Temperature sampling
+- Text preprocessing
+- Generation diversity

@@ -1,0 +1,19 @@
+Project: General Analysis Project V1
+
+Main Contents:
+- Data exploration
+- Statistical analysis
+- Visualization techniques
+- Basic modeling
+
+Libraries Used:
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+Key Features:
+- Data cleaning
+- Basic statistics
+- Visual analysis
+- Model prototyping

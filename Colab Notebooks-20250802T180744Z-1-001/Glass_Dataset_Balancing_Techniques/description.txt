@@ -1,0 +1,19 @@
+Project: Glass Dataset Balancing Techniques
+
+Main Contents:
+- Imbalanced data handling
+- Sampling techniques
+- Model evaluation
+- Performance metrics
+
+Libraries Used:
+- Imbalanced-learn
+- Scikit-learn
+- Pandas
+- NumPy
+
+Key Features:
+- SMOTE implementation
+- Undersampling methods
+- Balanced accuracy
+- ROC curve analysis

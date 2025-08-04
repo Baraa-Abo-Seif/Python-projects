@@ -1,0 +1,19 @@
+Project: 3D Coordinates Analysis
+
+Main Contents:
+- 3D data visualization
+- Spatial analysis
+- Pattern recognition
+- Clustering in 3D space
+
+Libraries Used:
+- Plotly
+- NumPy
+- Scipy
+- Scikit-learn
+
+Key Features:
+- 3D plotting
+- Distance calculations
+- Cluster analysis
+- Interactive visualization

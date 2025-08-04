@@ -1,0 +1,19 @@
+Project: Practice Sentiment Analysis Basic
+
+Main Contents:
+- Text preprocessing
+- Sentiment classification
+- Feature extraction
+- Model evaluation
+
+Libraries Used:
+- NLTK
+- TextBlob
+- Scikit-learn
+- Pandas
+
+Key Features:
+- Text cleaning
+- Polarity detection
+- Subjectivity analysis
+- Performance metrics

@@ -1,0 +1,19 @@
+Project: Abalone Data Analysis
+
+Main Contents:
+- Age prediction
+- Feature correlation
+- Regression modeling
+- Performance evaluation
+
+Libraries Used:
+- Pandas
+- Scikit-learn
+- NumPy
+- Seaborn
+
+Key Features:
+- Data preprocessing
+- Feature engineering
+- Model selection
+- Cross-validation

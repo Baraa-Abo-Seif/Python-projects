@@ -1,0 +1,19 @@
+Project: Deep Learning with CNN for Classification
+
+Main Contents:
+- Building CNN architecture for image classification
+- Image preprocessing and data augmentation
+- Model training and evaluation
+- Model optimization and fine-tuning
+
+Libraries Used:
+- TensorFlow/Keras
+- OpenCV
+- NumPy
+- Matplotlib
+
+Key Features:
+- Convolutional Neural Network implementation
+- Batch normalization and dropout layers
+- Learning rate scheduling
+- Model performance visualization

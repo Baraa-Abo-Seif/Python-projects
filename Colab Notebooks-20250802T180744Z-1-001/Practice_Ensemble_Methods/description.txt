@@ -1,0 +1,19 @@
+Project: Practice Ensemble Methods
+
+Main Contents:
+- Bagging techniques
+- Boosting algorithms
+- Stacking models
+- Voting classifiers
+
+Libraries Used:
+- Scikit-learn
+- XGBoost
+- LightGBM
+- CatBoost
+
+Key Features:
+- Model combination
+- Weighted voting
+- Ensemble optimization
+- Performance metrics

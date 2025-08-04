@@ -1,0 +1,19 @@
+Project: Face Recognition
+
+Main Contents:
+- Face detection
+- Feature extraction
+- Face embedding
+- Recognition algorithms
+
+Libraries Used:
+- face_recognition
+- dlib
+- OpenCV
+- NumPy
+
+Key Features:
+- Face landmarks detection
+- Face alignment
+- Similarity measurement
+- Real-time recognition

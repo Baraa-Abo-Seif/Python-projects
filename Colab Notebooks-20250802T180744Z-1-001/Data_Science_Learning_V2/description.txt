@@ -1,0 +1,19 @@
+Project: Data Science Learning V2
+
+Main Contents:
+- Intermediate data analysis
+- Advanced visualization
+- Statistical modeling
+- Machine learning basics
+
+Libraries Used:
+- Pandas
+- Scikit-learn
+- Seaborn
+- StatsModels
+
+Key Features:
+- Statistical testing
+- Model validation
+- Feature selection
+- Performance metrics

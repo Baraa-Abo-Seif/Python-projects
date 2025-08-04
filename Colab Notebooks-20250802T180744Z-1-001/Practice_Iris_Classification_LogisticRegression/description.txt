@@ -1,0 +1,19 @@
+Project: Practice Iris Classification LogisticRegression
+
+Main Contents:
+- Iris dataset analysis
+- Logistic regression
+- Feature selection
+- Model evaluation
+
+Libraries Used:
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+
+Key Features:
+- Binary classification
+- Multi-class extension
+- Parameter tuning
+- Performance metrics

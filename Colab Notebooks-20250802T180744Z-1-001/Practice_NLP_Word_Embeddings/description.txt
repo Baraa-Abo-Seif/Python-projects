@@ -1,0 +1,19 @@
+Project: Practice NLP Word Embeddings
+
+Main Contents:
+- Word embedding techniques
+- Vector representations
+- Semantic analysis
+- Model training
+
+Libraries Used:
+- Gensim
+- TensorFlow
+- NLTK
+- NumPy
+
+Key Features:
+- Word2Vec implementation
+- GloVe embeddings
+- FastText models
+- Semantic similarity

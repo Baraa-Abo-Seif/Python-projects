@@ -1,0 +1,19 @@
+Project: Feature Engineering Techniques
+
+Main Contents:
+- Feature creation and transformation
+- Feature scaling and normalization
+- Handling categorical variables
+- Feature selection methods
+
+Libraries Used:
+- Pandas
+- Scikit-learn
+- NumPy
+- Feature-engine
+
+Key Features:
+- One-hot encoding and label encoding
+- Feature scaling techniques
+- Polynomial features
+- Missing value imputation

@@ -1,0 +1,19 @@
+Project: Quick Exploratory Analysis V1
+
+Main Contents:
+- Rapid data profiling
+- Quick visualizations
+- Basic statistics
+- Initial insights
+
+Libraries Used:
+- Pandas-profiling
+- Sweetviz
+- Pandas
+- Matplotlib
+
+Key Features:
+- Automated EDA
+- Data quality checks
+- Distribution analysis
+- Correlation studies

@@ -1,0 +1,19 @@
+Project: Practice Image Classification CNN
+
+Main Contents:
+- CNN architecture
+- Image preprocessing
+- Model training
+- Performance optimization
+
+Libraries Used:
+- TensorFlow
+- OpenCV
+- NumPy
+- Matplotlib
+
+Key Features:
+- Convolutional layers
+- Pooling operations
+- Data augmentation
+- Transfer learning

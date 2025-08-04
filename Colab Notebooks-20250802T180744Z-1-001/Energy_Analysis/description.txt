@@ -1,0 +1,19 @@
+Project: Energy Analysis
+
+Main Contents:
+- Energy consumption patterns
+- Time series analysis
+- Forecasting models
+- Anomaly detection
+
+Libraries Used:
+- Pandas
+- NumPy
+- Statsmodels
+- Scikit-learn
+
+Key Features:
+- Load profile analysis
+- Peak detection
+- Consumption prediction
+- Pattern visualization

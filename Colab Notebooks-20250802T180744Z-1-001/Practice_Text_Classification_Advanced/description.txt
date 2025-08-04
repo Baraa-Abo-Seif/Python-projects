@@ -1,0 +1,20 @@
+Project: Text Classification with BERT
+
+Main Contents:
+- Advanced text preprocessing and cleaning
+- BERT model implementation for classification
+- Handling imbalanced datasets
+- Model evaluation and performance metrics
+
+Libraries Used:
+- TensorFlow
+- Transformers (HuggingFace)
+- NLTK
+- Pandas
+- NumPy
+
+Key Features:
+- Bidirectional Encoder Representations
+- Fine-tuning BERT for specific tasks
+- Attention mechanism utilization
+- Advanced text tokenization

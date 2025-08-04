@@ -1,0 +1,19 @@
+Project: Music Top 50 Analysis
+
+Main Contents:
+- Music trend analysis
+- Feature extraction
+- Popularity prediction
+- Pattern recognition
+
+Libraries Used:
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+Key Features:
+- Trend visualization
+- Statistical analysis
+- Genre classification
+- Correlation studies

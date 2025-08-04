@@ -1,0 +1,19 @@
+Project: Imbalanced Data Sampling
+
+Main Contents:
+- Sampling techniques
+- Class balancing
+- Model evaluation
+- Performance metrics
+
+Libraries Used:
+- Imbalanced-learn
+- Scikit-learn
+- Pandas
+- NumPy
+
+Key Features:
+- Over-sampling methods
+- Under-sampling methods
+- SMOTE variants
+- Performance analysis

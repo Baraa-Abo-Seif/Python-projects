@@ -1,0 +1,19 @@
+Project: Plant Disease CNN Classification
+
+Main Contents:
+- Image preprocessing
+- CNN architecture
+- Model training
+- Disease detection
+
+Libraries Used:
+- TensorFlow
+- OpenCV
+- NumPy
+- Matplotlib
+
+Key Features:
+- Data augmentation
+- Transfer learning
+- Model optimization
+- Visualization tools

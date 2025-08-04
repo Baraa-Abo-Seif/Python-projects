@@ -1,0 +1,19 @@
+Project: Practice NLP Transformers
+
+Main Contents:
+- Transformer architecture
+- Attention mechanisms
+- Pre-trained models
+- Fine-tuning
+
+Libraries Used:
+- Transformers
+- PyTorch
+- TensorFlow
+- NLTK
+
+Key Features:
+- BERT implementation
+- Multi-head attention
+- Transfer learning
+- Task-specific tuning

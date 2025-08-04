@@ -1,0 +1,19 @@
+Project: Data Plotting with Matplotlib
+
+Main Contents:
+- Advanced plotting techniques
+- Custom visualizations
+- Multiple plot types
+- Figure composition
+
+Libraries Used:
+- Matplotlib
+- Seaborn
+- Pandas
+- NumPy
+
+Key Features:
+- Complex plot layouts
+- Custom color schemes
+- Interactive plots
+- Publication-ready figures

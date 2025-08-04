@@ -1,0 +1,19 @@
+Project: Practice Cross Validation
+
+Main Contents:
+- Model validation techniques
+- K-fold cross-validation
+- Stratified sampling
+- Performance evaluation
+
+Libraries Used:
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+
+Key Features:
+- Cross-validation splits
+- Performance metrics
+- Model selection
+- Bias-variance analysis

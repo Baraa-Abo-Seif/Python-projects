@@ -1,0 +1,19 @@
+Project: Practice Decision Trees
+
+Main Contents:
+- Tree-based learning
+- Split criteria
+- Pruning techniques
+- Tree visualization
+
+Libraries Used:
+- Scikit-learn
+- Graphviz
+- Pandas
+- NumPy
+
+Key Features:
+- Decision tree classifier
+- Feature importance
+- Tree optimization
+- Rule extraction

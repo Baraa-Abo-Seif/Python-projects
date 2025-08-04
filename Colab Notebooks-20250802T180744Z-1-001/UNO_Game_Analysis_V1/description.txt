@@ -1,0 +1,19 @@
+Project: UNO Game Analysis
+
+Main Contents:
+- Game strategy analysis
+- Player behavior modeling
+- Outcome prediction
+- Pattern recognition
+
+Libraries Used:
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+
+Key Features:
+- Strategy evaluation
+- Statistical analysis
+- Pattern detection
+- Performance metrics

@@ -1,0 +1,19 @@
+Project: Quick Exploratory Analysis
+
+Main Contents:
+- Rapid data profiling
+- Basic statistical analysis
+- Quick visualizations
+- Initial insights generation
+
+Libraries Used:
+- Pandas
+- Pandas-profiling
+- Matplotlib
+- Seaborn
+
+Key Features:
+- Automated EDA
+- Basic statistics
+- Data quality checks
+- Quick visualizations

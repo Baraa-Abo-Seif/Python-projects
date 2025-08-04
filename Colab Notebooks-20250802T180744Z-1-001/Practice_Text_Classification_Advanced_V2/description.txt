@@ -1,0 +1,19 @@
+Project: Practice Text Classification Advanced V2
+
+Main Contents:
+- Advanced NLP techniques
+- Deep learning models
+- Transfer learning
+- Model optimization
+
+Libraries Used:
+- Transformers
+- TensorFlow
+- BERT
+- Pandas
+
+Key Features:
+- Pre-trained models
+- Fine-tuning
+- Multi-class classification
+- Performance metrics

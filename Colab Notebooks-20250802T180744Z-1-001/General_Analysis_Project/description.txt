@@ -1,0 +1,19 @@
+Project: General Analysis Project
+
+Main Contents:
+- Data exploration
+- Statistical analysis
+- Feature engineering
+- Model development
+
+Libraries Used:
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+
+Key Features:
+- Data preprocessing
+- Exploratory analysis
+- Model selection
+- Performance evaluation

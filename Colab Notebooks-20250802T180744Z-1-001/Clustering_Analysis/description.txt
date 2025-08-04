@@ -1,0 +1,19 @@
+Project: Clustering Analysis
+
+Main Contents:
+- Data preprocessing
+- Clustering algorithms
+- Cluster evaluation
+- Result visualization
+
+Libraries Used:
+- Scikit-learn
+- NumPy
+- Matplotlib
+- Seaborn
+
+Key Features:
+- K-means clustering
+- Hierarchical clustering
+- Silhouette analysis
+- Cluster interpretation

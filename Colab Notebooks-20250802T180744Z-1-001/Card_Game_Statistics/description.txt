@@ -1,0 +1,19 @@
+Project: Card Game Statistics
+
+Main Contents:
+- Probability analysis
+- Game strategy evaluation
+- Player performance metrics
+- Statistical modeling
+
+Libraries Used:
+- NumPy
+- Pandas
+- SciPy
+- Matplotlib
+
+Key Features:
+- Probability calculations
+- Strategy optimization
+- Performance tracking
+- Statistical testing
