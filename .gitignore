@@ -1,0 +1,16 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python virtual environment
+venv/
+env/
+*.pyc
+
+# API keys and sensitive information
+.env
+*.key
+credentials.json
+
+# Specific notebooks with sensitive information
+Colab Notebooks-20250802T180744Z-1-001/Text_Classification_Final_V1/Text_Classification_Final_V1.ipynb
+Colab Notebooks-20250802T180744Z-1-001/Text_Classification_Final_V2/Text_Classification_Final_V2.ipynb
